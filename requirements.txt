@@ -1,0 +1,6 @@
+boto3
+faker
+python-dotenv
+pytest
+ruff
+PyYAML
