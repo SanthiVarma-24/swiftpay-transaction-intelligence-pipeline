@@ -1,0 +1,55 @@
+
+# SwiftPay simulation configuration
+
+simulation:
+  start_date: "2026-11-02"
+  num_days: 5
+  timezone_offset_hours: 5.5
+  faker_locale: "en_IN"
+  currency: "INR"
+
+merchants:
+  count: 200
+  random_seed: 42
+  min_onboarding_date: "2021-01-01"
+  simulation_date: "2026-11-01"
+
+terminals:
+  random_seed: 42
+  min_per_merchant: 1
+  max_per_merchant: 5
+
+transactions:
+  random_seed: 42
+  transactions_per_day: 5000
+  num_customers: 2000
+
+risk_events:
+  random_seed: 43
+  count: 2500
+  review_threshold: 40
+  block_threshold: 75
+
+settlements:
+  random_seed: 44
+  chargeback_probability: 0.02
+
+dirty_data:
+  random_seed: 45
+  duplicate_count: 25
+  orphan_risk_count: 5
+  invalid_settlement_count: 5
+
+  transaction_issue_counts:
+    null_merchant_id: 10
+    null_terminal_id: 10
+    negative_amount: 10
+    malformed_timestamp: 10
+    inconsistent_failure_reason: 10
+    invalid_terminal_reference: 10
+    nonstandard_payment_method: 10
+    nonstandard_transaction_status: 10
+
+samples:
+  random_seed: 46
+  transaction_count: 100
