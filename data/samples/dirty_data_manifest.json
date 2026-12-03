@@ -1,0 +1,939 @@
+{
+    "random_seed": 45,
+    "total_injected_issues": 115,
+    "issue_counts": {
+        "null_merchant_id": 10,
+        "null_terminal_id": 10,
+        "negative_amount": 10,
+        "malformed_timestamp": 10,
+        "inconsistent_failure_reason": 10,
+        "invalid_terminal_reference": 10,
+        "nonstandard_payment_method": 10,
+        "nonstandard_transaction_status": 10,
+        "duplicate_event_id": 25,
+        "orphan_risk_event": 5,
+        "settlement_before_transaction": 5
+    },
+    "records": [
+        {
+            "dataset": "transactions",
+            "record_id": "d9a820ab-11df-59c8-9c29-9e7ed9a69a22",
+            "issue": "null_merchant_id",
+            "field": "merchant_id",
+            "original_value": "M00053",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "0826257f-313e-57e3-b063-0bdb56c0a31b",
+            "issue": "null_merchant_id",
+            "field": "merchant_id",
+            "original_value": "M00183",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "37f82d49-4fe5-5dc3-b3b5-5db308ab1113",
+            "issue": "null_merchant_id",
+            "field": "merchant_id",
+            "original_value": "M00047",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "5935f2c2-03f0-5cd3-81b2-19fc4c7ea16c",
+            "issue": "null_merchant_id",
+            "field": "merchant_id",
+            "original_value": "M00143",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "2bafb9c8-29d4-51d1-a8db-56cffbb029b9",
+            "issue": "null_merchant_id",
+            "field": "merchant_id",
+            "original_value": "M00167",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "3b3c720e-002e-58a0-9736-49b820599209",
+            "issue": "null_merchant_id",
+            "field": "merchant_id",
+            "original_value": "M00125",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "59d7185a-8579-5a4e-815d-369ea8a89850",
+            "issue": "null_merchant_id",
+            "field": "merchant_id",
+            "original_value": "M00068",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "3c4c15ef-ef2e-5786-a6a3-cd4147f7e908",
+            "issue": "null_merchant_id",
+            "field": "merchant_id",
+            "original_value": "M00114",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "ff992fe1-1277-5c0e-80f2-678489d14b5a",
+            "issue": "null_merchant_id",
+            "field": "merchant_id",
+            "original_value": "M00038",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "fd6a4faa-37c4-50cf-8f05-d79c1d51d51f",
+            "issue": "null_merchant_id",
+            "field": "merchant_id",
+            "original_value": "M00139",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "6d8320d4-43ca-5af3-9d28-bfc4b5343dd8",
+            "issue": "null_terminal_id",
+            "field": "terminal_id",
+            "original_value": "T00613",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "35a901bb-d413-5d2c-98c9-3966ed8cbf89",
+            "issue": "null_terminal_id",
+            "field": "terminal_id",
+            "original_value": "T00171",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "16ae7baa-1852-56ba-b595-cb0b9d4979d7",
+            "issue": "null_terminal_id",
+            "field": "terminal_id",
+            "original_value": "T00352",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "2ae4bfe6-0fc3-510f-8c19-95f798c1de6f",
+            "issue": "null_terminal_id",
+            "field": "terminal_id",
+            "original_value": "T00155",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "a1c16a4d-e79b-52ee-a377-7a7e2a3e8a8d",
+            "issue": "null_terminal_id",
+            "field": "terminal_id",
+            "original_value": "T00499",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "69e90057-9d89-5c98-9128-962b1680a6c6",
+            "issue": "null_terminal_id",
+            "field": "terminal_id",
+            "original_value": "T00502",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "2c0d3eb8-2c6c-5441-95c8-b0fb332f8cba",
+            "issue": "null_terminal_id",
+            "field": "terminal_id",
+            "original_value": "T00582",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "2eee6c19-91d8-5e12-8f68-d4c84a88b0d6",
+            "issue": "null_terminal_id",
+            "field": "terminal_id",
+            "original_value": "T00378",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "026500c1-5905-56a1-adcf-5cbd3805c8b6",
+            "issue": "null_terminal_id",
+            "field": "terminal_id",
+            "original_value": "T00390",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "ca0640fd-907b-5818-8733-56500a423641",
+            "issue": "null_terminal_id",
+            "field": "terminal_id",
+            "original_value": "T00283",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "cc2fa169-8e0e-5312-9b60-054e5723ea43",
+            "issue": "negative_amount",
+            "field": "transaction_amount",
+            "original_value": 3711.3,
+            "modified_value": -3711.3
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "86c3fe59-b2c4-5493-872c-92c740c280fc",
+            "issue": "negative_amount",
+            "field": "transaction_amount",
+            "original_value": 1735.01,
+            "modified_value": -1735.01
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "bcd46e6a-9099-5fc9-87e7-ce20c4d2d746",
+            "issue": "negative_amount",
+            "field": "transaction_amount",
+            "original_value": 12756.93,
+            "modified_value": -12756.93
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "dee21ebd-77a1-5a27-95c1-a70561a59ca4",
+            "issue": "negative_amount",
+            "field": "transaction_amount",
+            "original_value": 2557.23,
+            "modified_value": -2557.23
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "1d83672b-aa5e-51e1-93aa-ca665c470f2f",
+            "issue": "negative_amount",
+            "field": "transaction_amount",
+            "original_value": 36215.49,
+            "modified_value": -36215.49
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "7d1cc5eb-ac0c-549d-81f4-32dab51828e6",
+            "issue": "negative_amount",
+            "field": "transaction_amount",
+            "original_value": 1342.64,
+            "modified_value": -1342.64
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "22a7e33f-5ae5-55f7-afc6-05949dda119c",
+            "issue": "negative_amount",
+            "field": "transaction_amount",
+            "original_value": 3155.29,
+            "modified_value": -3155.29
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "b5e4aaba-70fd-5e3c-b25d-4e8008054a64",
+            "issue": "negative_amount",
+            "field": "transaction_amount",
+            "original_value": 4087.16,
+            "modified_value": -4087.16
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "045fde70-336f-54b4-aa9c-31daf6100d76",
+            "issue": "negative_amount",
+            "field": "transaction_amount",
+            "original_value": 29841.38,
+            "modified_value": -29841.38
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "65c3e590-c906-53ad-a8c3-4baba35896c7",
+            "issue": "negative_amount",
+            "field": "transaction_amount",
+            "original_value": 1655.58,
+            "modified_value": -1655.58
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "58444379-1f15-57d4-b774-97efe25127d6",
+            "issue": "malformed_timestamp",
+            "field": "transaction_timestamp",
+            "original_value": "2026-11-04T10:35:08+00:00",
+            "modified_value": "invalid_timestamp"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "8a746b66-d408-55f8-ae55-2fc33201a702",
+            "issue": "malformed_timestamp",
+            "field": "transaction_timestamp",
+            "original_value": "2026-11-02T17:02:16+00:00",
+            "modified_value": "invalid_timestamp"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "807e1d06-5c90-59bf-a487-0b33988b6d1d",
+            "issue": "malformed_timestamp",
+            "field": "transaction_timestamp",
+            "original_value": "2026-11-06T08:30:35+00:00",
+            "modified_value": "invalid_timestamp"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "1a888505-3020-5f38-80fe-c3b9c3fe1b93",
+            "issue": "malformed_timestamp",
+            "field": "transaction_timestamp",
+            "original_value": "2026-11-02T03:21:30+00:00",
+            "modified_value": "invalid_timestamp"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "5d59ca66-94fa-5903-a80c-3746d9ffac25",
+            "issue": "malformed_timestamp",
+            "field": "transaction_timestamp",
+            "original_value": "2026-11-01T23:26:35+00:00",
+            "modified_value": "invalid_timestamp"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "a2b90ad7-9470-502f-979f-c45801f77303",
+            "issue": "malformed_timestamp",
+            "field": "transaction_timestamp",
+            "original_value": "2026-11-02T21:34:51+00:00",
+            "modified_value": "invalid_timestamp"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "62c14846-53f2-5354-8fdb-ec94cead2e49",
+            "issue": "malformed_timestamp",
+            "field": "transaction_timestamp",
+            "original_value": "2026-11-03T20:56:53+00:00",
+            "modified_value": "invalid_timestamp"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "e3c185a8-a18a-50b5-b4f3-9996b1d3e151",
+            "issue": "malformed_timestamp",
+            "field": "transaction_timestamp",
+            "original_value": "2026-11-03T10:25:54+00:00",
+            "modified_value": "invalid_timestamp"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "dd50ba0f-78e7-5a40-88c6-ad4fac4aaa77",
+            "issue": "malformed_timestamp",
+            "field": "transaction_timestamp",
+            "original_value": "2026-11-04T02:39:19+00:00",
+            "modified_value": "invalid_timestamp"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "37e36b3e-d107-5151-99ae-031cc9948ebf",
+            "issue": "malformed_timestamp",
+            "field": "transaction_timestamp",
+            "original_value": "2026-11-06T12:27:07+00:00",
+            "modified_value": "invalid_timestamp"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "dd9a32f5-9353-5072-87e1-a068b80f6eb2",
+            "issue": "inconsistent_failure_reason",
+            "field": "failure_reason",
+            "original_value": null,
+            "modified_value": "bank_timeout"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "8cbe874e-cb7e-5580-824b-7a63a0f5c621",
+            "issue": "inconsistent_failure_reason",
+            "field": "failure_reason",
+            "original_value": null,
+            "modified_value": "bank_timeout"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "b14b30e4-bdc9-51f6-804a-0e2090add0e1",
+            "issue": "inconsistent_failure_reason",
+            "field": "failure_reason",
+            "original_value": null,
+            "modified_value": "bank_timeout"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "d5885e7c-0515-52cd-bad7-249edd7153a3",
+            "issue": "inconsistent_failure_reason",
+            "field": "failure_reason",
+            "original_value": null,
+            "modified_value": "bank_timeout"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "60d3d6d7-31a1-5e43-bff4-5df8c0e73308",
+            "issue": "inconsistent_failure_reason",
+            "field": "failure_reason",
+            "original_value": null,
+            "modified_value": "bank_timeout"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "8720a79c-2c59-50fd-89b7-8af489dc711b",
+            "issue": "inconsistent_failure_reason",
+            "field": "failure_reason",
+            "original_value": null,
+            "modified_value": "bank_timeout"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "2d90a0bc-4f75-52df-9bd1-4e46dfbdfe25",
+            "issue": "inconsistent_failure_reason",
+            "field": "failure_reason",
+            "original_value": "transaction_limit_exceeded",
+            "modified_value": null
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "b68f1842-b66d-5775-94ca-45df12c531c3",
+            "issue": "inconsistent_failure_reason",
+            "field": "failure_reason",
+            "original_value": null,
+            "modified_value": "bank_timeout"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "5cc63bd6-6845-5fee-87eb-7e075d2df5e4",
+            "issue": "inconsistent_failure_reason",
+            "field": "failure_reason",
+            "original_value": null,
+            "modified_value": "bank_timeout"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "213653ea-97ab-594c-a832-ad81791d5812",
+            "issue": "inconsistent_failure_reason",
+            "field": "failure_reason",
+            "original_value": null,
+            "modified_value": "bank_timeout"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "4f388e79-0be1-50d9-8968-de3166db0576",
+            "issue": "invalid_terminal_reference",
+            "field": "terminal_id",
+            "original_value": "T00420",
+            "modified_value": "INVALID_TERMINAL_999"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "deaaf79e-6f11-5200-8da0-0a4c5eb26917",
+            "issue": "invalid_terminal_reference",
+            "field": "terminal_id",
+            "original_value": "T00307",
+            "modified_value": "INVALID_TERMINAL_999"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "8b1b1548-d46c-51bb-a6ab-263ffa355bb8",
+            "issue": "invalid_terminal_reference",
+            "field": "terminal_id",
+            "original_value": "T00251",
+            "modified_value": "INVALID_TERMINAL_999"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "213ce135-d1be-512a-8d5c-ac708d2e1cd5",
+            "issue": "invalid_terminal_reference",
+            "field": "terminal_id",
+            "original_value": "T00212",
+            "modified_value": "INVALID_TERMINAL_999"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "db570f65-5288-5f4f-be1a-345f233973e4",
+            "issue": "invalid_terminal_reference",
+            "field": "terminal_id",
+            "original_value": "T00261",
+            "modified_value": "INVALID_TERMINAL_999"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "c7b3ecc8-eb15-5ef9-87cc-3708f2a7b765",
+            "issue": "invalid_terminal_reference",
+            "field": "terminal_id",
+            "original_value": "T00402",
+            "modified_value": "INVALID_TERMINAL_999"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "26456cbc-cc3d-5003-8e5b-30cc031815e4",
+            "issue": "invalid_terminal_reference",
+            "field": "terminal_id",
+            "original_value": "T00343",
+            "modified_value": "INVALID_TERMINAL_999"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "98d00c66-4966-50e7-8a23-050e431b69ab",
+            "issue": "invalid_terminal_reference",
+            "field": "terminal_id",
+            "original_value": "T00203",
+            "modified_value": "INVALID_TERMINAL_999"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "7d7e8643-6819-548a-afcd-3c43e2a3d99a",
+            "issue": "invalid_terminal_reference",
+            "field": "terminal_id",
+            "original_value": "T00458",
+            "modified_value": "INVALID_TERMINAL_999"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "678b4b44-11c7-51a2-b980-af728a91a519",
+            "issue": "invalid_terminal_reference",
+            "field": "terminal_id",
+            "original_value": "T00263",
+            "modified_value": "INVALID_TERMINAL_999"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "55eeaf42-1c4c-5487-860e-c8d0ae09c1d3",
+            "issue": "nonstandard_payment_method",
+            "field": "payment_method",
+            "original_value": "debit_card",
+            "modified_value": " debit_card "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "a493e884-609f-52a1-8ce6-e8c8b1d476c0",
+            "issue": "nonstandard_payment_method",
+            "field": "payment_method",
+            "original_value": "UPI",
+            "modified_value": " upi "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "307a7c79-4c16-5f98-b1be-6c4cc84a80f1",
+            "issue": "nonstandard_payment_method",
+            "field": "payment_method",
+            "original_value": "wallet",
+            "modified_value": " wallet "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "6d95a942-552b-50c4-a940-1e7868c10b7c",
+            "issue": "nonstandard_payment_method",
+            "field": "payment_method",
+            "original_value": "net_banking",
+            "modified_value": " net_banking "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "fa3cdf4a-cdbf-5d7c-82c5-1f5b88a5e138",
+            "issue": "nonstandard_payment_method",
+            "field": "payment_method",
+            "original_value": "debit_card",
+            "modified_value": " debit_card "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "5c157ac6-a8cc-514b-815f-fe636cb79c72",
+            "issue": "nonstandard_payment_method",
+            "field": "payment_method",
+            "original_value": "UPI",
+            "modified_value": " upi "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "ec876cc2-bc50-5835-9599-e3c24d816618",
+            "issue": "nonstandard_payment_method",
+            "field": "payment_method",
+            "original_value": "wallet",
+            "modified_value": " wallet "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "6e3d50ca-ecdd-5935-9adc-d460c747810f",
+            "issue": "nonstandard_payment_method",
+            "field": "payment_method",
+            "original_value": "UPI",
+            "modified_value": " upi "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "ded0a929-b538-5f85-abed-31451bac0d23",
+            "issue": "nonstandard_payment_method",
+            "field": "payment_method",
+            "original_value": "wallet",
+            "modified_value": " wallet "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "243c4199-b12c-55e1-82a3-7227c68a41f0",
+            "issue": "nonstandard_payment_method",
+            "field": "payment_method",
+            "original_value": "wallet",
+            "modified_value": " wallet "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "9ddf4b08-5111-5610-bd26-ba49f3a5c08a",
+            "issue": "nonstandard_transaction_status",
+            "field": "transaction_status",
+            "original_value": "failed",
+            "modified_value": " FAILED "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "0339667b-9a81-5820-adf8-ff4b96a4c439",
+            "issue": "nonstandard_transaction_status",
+            "field": "transaction_status",
+            "original_value": "reversed",
+            "modified_value": " REVERSED "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "fa0f4cf6-2774-544f-a2ff-705c984aa013",
+            "issue": "nonstandard_transaction_status",
+            "field": "transaction_status",
+            "original_value": "success",
+            "modified_value": " SUCCESS "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "8b537987-54d7-5417-935f-70292bcf077d",
+            "issue": "nonstandard_transaction_status",
+            "field": "transaction_status",
+            "original_value": "failed",
+            "modified_value": " FAILED "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "3e6fc8c3-3f34-58b3-bbc9-14a0ee7bb3c4",
+            "issue": "nonstandard_transaction_status",
+            "field": "transaction_status",
+            "original_value": "success",
+            "modified_value": " SUCCESS "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "52328863-2c23-5dcc-9f78-67359b9f7f27",
+            "issue": "nonstandard_transaction_status",
+            "field": "transaction_status",
+            "original_value": "success",
+            "modified_value": " SUCCESS "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "50b69096-7d7e-5188-ac72-eb071164571f",
+            "issue": "nonstandard_transaction_status",
+            "field": "transaction_status",
+            "original_value": "success",
+            "modified_value": " SUCCESS "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "fb1dc1ab-7d49-57db-ab44-3515c6127837",
+            "issue": "nonstandard_transaction_status",
+            "field": "transaction_status",
+            "original_value": "success",
+            "modified_value": " SUCCESS "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "cbd81e2a-2f6e-520b-aeb2-b327fb669991",
+            "issue": "nonstandard_transaction_status",
+            "field": "transaction_status",
+            "original_value": "success",
+            "modified_value": " SUCCESS "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "29d12538-a27b-5a7e-960d-fc6c18bd8099",
+            "issue": "nonstandard_transaction_status",
+            "field": "transaction_status",
+            "original_value": "failed",
+            "modified_value": " FAILED "
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "2e366fc7-e878-5097-9370-dc357bf72d86",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "2e366fc7-e878-5097-9370-dc357bf72d86",
+            "modified_value": "2e366fc7-e878-5097-9370-dc357bf72d86"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "94775895-0e60-52fb-b730-fd7a27ef689a",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "94775895-0e60-52fb-b730-fd7a27ef689a",
+            "modified_value": "94775895-0e60-52fb-b730-fd7a27ef689a"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "9a48d22b-e772-5181-bf0f-ab423e4b3ac7",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "9a48d22b-e772-5181-bf0f-ab423e4b3ac7",
+            "modified_value": "9a48d22b-e772-5181-bf0f-ab423e4b3ac7"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "94f6c4f6-e5d3-5dc2-b392-9c002fdfda25",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "94f6c4f6-e5d3-5dc2-b392-9c002fdfda25",
+            "modified_value": "94f6c4f6-e5d3-5dc2-b392-9c002fdfda25"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "41f7b45a-677f-56a3-9b29-8aece0bc614b",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "41f7b45a-677f-56a3-9b29-8aece0bc614b",
+            "modified_value": "41f7b45a-677f-56a3-9b29-8aece0bc614b"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "0b51fb70-0a7e-5391-8083-5a0749d2c7b2",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "0b51fb70-0a7e-5391-8083-5a0749d2c7b2",
+            "modified_value": "0b51fb70-0a7e-5391-8083-5a0749d2c7b2"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "b4fce6ff-8b6a-5aa0-b085-7efdb748715f",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "b4fce6ff-8b6a-5aa0-b085-7efdb748715f",
+            "modified_value": "b4fce6ff-8b6a-5aa0-b085-7efdb748715f"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "0cd7e718-711b-55d0-9d34-ce7d6cef8185",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "0cd7e718-711b-55d0-9d34-ce7d6cef8185",
+            "modified_value": "0cd7e718-711b-55d0-9d34-ce7d6cef8185"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "f612f76d-a675-5424-aa78-25c1bf3daa9b",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "f612f76d-a675-5424-aa78-25c1bf3daa9b",
+            "modified_value": "f612f76d-a675-5424-aa78-25c1bf3daa9b"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "ee452f3e-218b-5a91-8070-4796eb0175ca",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "ee452f3e-218b-5a91-8070-4796eb0175ca",
+            "modified_value": "ee452f3e-218b-5a91-8070-4796eb0175ca"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "b2a69b89-ed9d-5d32-92ed-612f540d6ae0",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "b2a69b89-ed9d-5d32-92ed-612f540d6ae0",
+            "modified_value": "b2a69b89-ed9d-5d32-92ed-612f540d6ae0"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "a277c9b1-0cee-5bae-9ace-66a0096ad5b0",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "a277c9b1-0cee-5bae-9ace-66a0096ad5b0",
+            "modified_value": "a277c9b1-0cee-5bae-9ace-66a0096ad5b0"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "7440ebe8-e47c-53c6-b4aa-fb9970ce9b9d",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "7440ebe8-e47c-53c6-b4aa-fb9970ce9b9d",
+            "modified_value": "7440ebe8-e47c-53c6-b4aa-fb9970ce9b9d"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "752bd992-c034-50a9-97fa-92fac5fe57d6",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "752bd992-c034-50a9-97fa-92fac5fe57d6",
+            "modified_value": "752bd992-c034-50a9-97fa-92fac5fe57d6"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "477bb0dc-f204-515c-8073-0bcdcbdc1928",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "477bb0dc-f204-515c-8073-0bcdcbdc1928",
+            "modified_value": "477bb0dc-f204-515c-8073-0bcdcbdc1928"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "01c70dac-724b-5023-93ff-e42c7ba937d3",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "01c70dac-724b-5023-93ff-e42c7ba937d3",
+            "modified_value": "01c70dac-724b-5023-93ff-e42c7ba937d3"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "0401419d-6dbc-56ab-b064-913948d6fba7",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "0401419d-6dbc-56ab-b064-913948d6fba7",
+            "modified_value": "0401419d-6dbc-56ab-b064-913948d6fba7"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "bdb8f024-8e90-52f8-87b2-d37485107158",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "bdb8f024-8e90-52f8-87b2-d37485107158",
+            "modified_value": "bdb8f024-8e90-52f8-87b2-d37485107158"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "d0244dfc-ef57-54d0-8ea3-6e044db0e256",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "d0244dfc-ef57-54d0-8ea3-6e044db0e256",
+            "modified_value": "d0244dfc-ef57-54d0-8ea3-6e044db0e256"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "1ae58ffa-be9f-53f1-93e8-cf27351718cf",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "1ae58ffa-be9f-53f1-93e8-cf27351718cf",
+            "modified_value": "1ae58ffa-be9f-53f1-93e8-cf27351718cf"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "6ff637e7-8f4d-5bd6-b40f-3b743533acd8",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "6ff637e7-8f4d-5bd6-b40f-3b743533acd8",
+            "modified_value": "6ff637e7-8f4d-5bd6-b40f-3b743533acd8"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "b5a35645-a386-568b-a493-c6501c6605ab",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "b5a35645-a386-568b-a493-c6501c6605ab",
+            "modified_value": "b5a35645-a386-568b-a493-c6501c6605ab"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "7b98698c-597e-5e39-b00b-911fa910a141",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "7b98698c-597e-5e39-b00b-911fa910a141",
+            "modified_value": "7b98698c-597e-5e39-b00b-911fa910a141"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "681cc739-45f0-58b9-95a6-c9e99a9f2d78",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "681cc739-45f0-58b9-95a6-c9e99a9f2d78",
+            "modified_value": "681cc739-45f0-58b9-95a6-c9e99a9f2d78"
+        },
+        {
+            "dataset": "transactions",
+            "record_id": "3f39871f-6ad4-596b-a30d-50f9f32e8250",
+            "issue": "duplicate_event_id",
+            "field": "event_id",
+            "original_value": "3f39871f-6ad4-596b-a30d-50f9f32e8250",
+            "modified_value": "3f39871f-6ad4-596b-a30d-50f9f32e8250"
+        },
+        {
+            "dataset": "risk_events",
+            "record_id": "8a0c0e1c-cb31-586e-91d6-3ca84950e994",
+            "issue": "orphan_risk_event",
+            "field": "transaction_id",
+            "original_value": "TX00019562",
+            "modified_value": "INVALID_TX_00001"
+        },
+        {
+            "dataset": "risk_events",
+            "record_id": "9a4097d3-bdef-5cb6-865b-b386a0f93119",
+            "issue": "orphan_risk_event",
+            "field": "transaction_id",
+            "original_value": "TX00002783",
+            "modified_value": "INVALID_TX_00002"
+        },
+        {
+            "dataset": "risk_events",
+            "record_id": "092e5e08-f42f-5ace-9816-524b7eb6058c",
+            "issue": "orphan_risk_event",
+            "field": "transaction_id",
+            "original_value": "TX00003141",
+            "modified_value": "INVALID_TX_00003"
+        },
+        {
+            "dataset": "risk_events",
+            "record_id": "9ccb4145-2bca-5674-9a82-9d4c11e530b7",
+            "issue": "orphan_risk_event",
+            "field": "transaction_id",
+            "original_value": "TX00023137",
+            "modified_value": "INVALID_TX_00004"
+        },
+        {
+            "dataset": "risk_events",
+            "record_id": "2b6de16d-ba16-550b-a04e-ee247c5044c3",
+            "issue": "orphan_risk_event",
+            "field": "transaction_id",
+            "original_value": "TX00016820",
+            "modified_value": "INVALID_TX_00005"
+        },
+        {
+            "dataset": "settlements",
+            "record_id": "ST00018783",
+            "issue": "settlement_before_transaction",
+            "field": "settlement_date",
+            "original_value": "2026-11-09",
+            "modified_value": "2026-11-04"
+        },
+        {
+            "dataset": "settlements",
+            "record_id": "ST00007853",
+            "issue": "settlement_before_transaction",
+            "field": "settlement_date",
+            "original_value": "2026-11-06",
+            "modified_value": "2026-11-01"
+        },
+        {
+            "dataset": "settlements",
+            "record_id": "ST00016274",
+            "issue": "settlement_before_transaction",
+            "field": "settlement_date",
+            "original_value": "2026-11-07",
+            "modified_value": "2026-11-04"
+        },
+        {
+            "dataset": "settlements",
+            "record_id": "ST00015011",
+            "issue": "settlement_before_transaction",
+            "field": "settlement_date",
+            "original_value": "2026-11-07",
+            "modified_value": "2026-11-02"
+        },
+        {
+            "dataset": "settlements",
+            "record_id": "ST00007553",
+            "issue": "settlement_before_transaction",
+            "field": "settlement_date",
+            "original_value": "2026-11-05",
+            "modified_value": "2026-10-31"
+        }
+    ]
+}
