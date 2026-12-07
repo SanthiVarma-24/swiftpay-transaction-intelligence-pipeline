@@ -74,3 +74,12 @@ desktop.ini
 # Jupyter Notebook checkpoints
 # ==========================================
 .ipynb_checkpoints/
+
+# ==========================================
+# Account-specific AWS configuration
+# Retain reusable configuration templates
+# ==========================================
+config/aws.yaml
+config/iam/ingestion-permissions-policy.json
+config/iam/review-permissions-policy.json
+config/iam/redshift-load-policy.json
