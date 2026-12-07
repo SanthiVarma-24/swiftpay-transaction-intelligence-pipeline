@@ -1,0 +1,174 @@
+﻿python : 2026-12-04 19:24:43,910 | INFO | Found credentials in shared credentials 
+file: ~/.aws/credentials
+At line:1 char:1
++ python scripts/run_athena_sql.py sql/athena/03_raw_data_exploration.s ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-04 19:2...aws/credentials:Stri 
+   ng) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-04 19:24:44,093 | INFO | Executing statement 1 of 5
+2026-12-04 19:24:44,978 | INFO | Query submitted: 
+9217e10d-c53f-4b29-818b-9f72f2526456
+2026-12-04 19:24:47,079 | INFO | Query succeeded. Bytes scanned: 12528796
+2026-12-04 19:24:47,197 | INFO | Executing statement 2 of 5
+2026-12-04 19:24:47,303 | INFO | Query submitted: 
+1619d25f-e036-4864-b6d8-33b00d2e2ddc
+2026-12-04 19:24:49,409 | INFO | Query succeeded. Bytes scanned: 12528796
+2026-12-04 19:24:49,546 | INFO | Executing statement 3 of 5
+2026-12-04 19:24:49,662 | INFO | Query submitted: 
+d397fea2-6a99-4939-8665-3c45763afe46
+2026-12-04 19:24:51,759 | INFO | Query succeeded. Bytes scanned: 12528796
+2026-12-04 19:24:51,874 | INFO | Additional rows are available in Athena
+2026-12-04 19:24:51,874 | INFO | Executing statement 4 of 5
+2026-12-04 19:24:51,963 | INFO | Query submitted: 
+68d845cd-b7c7-45bb-81c0-3cd0036afa03
+2026-12-04 19:24:54,058 | INFO | Query succeeded. Bytes scanned: 12567492
+2026-12-04 19:24:54,177 | INFO | Executing statement 5 of 5
+2026-12-04 19:24:54,264 | INFO | Query submitted: 
+dae839ae-6b05-4ee4-b0ee-32ebc42741fa
+2026-12-04 19:24:56,359 | INFO | Query succeeded. Bytes scanned: 12528796
+2026-12-04 19:24:56,482 | INFO | Additional rows are available in Athena
+2026-12-04 19:24:56,482 | INFO | All 5 SQL statements completed successfully
+
+--------------------------------------------------------------------------------
+business_date | transaction_count | total_amount
+2026-11-02 | 5003 | 7.828110957E7
+2026-11-03 | 5003 | 7.382887298E7
+2026-11-04 | 5000 | 7.548571737E7
+2026-11-05 | 5006 | 7.709556224E7
+2026-11-06 | 5003 | 7.753331046E7
+NULL | 10 | 125460.91
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+payment_method | transaction_count | percentage
+UPI | 8853 | 35.38
+wallet | 8802 | 35.17
+debit_card | 3102 | 12.4
+credit_card | 3009 | 12.02
+net_banking | 1249 | 4.99
+ wallet  | 4 | 0.02
+ upi  | 3 | 0.01
+ debit_card  | 2 | 0.01
+ net_banking  | 1 | 0.0
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+event_id | occurrence_count
+01c70dac-724b-5023-93ff-e42c7ba937d3 | 2
+0401419d-6dbc-56ab-b064-913948d6fba7 | 2
+0b51fb70-0a7e-5391-8083-5a0749d2c7b2 | 2
+0cd7e718-711b-55d0-9d34-ce7d6cef8185 | 2
+1ae58ffa-be9f-53f1-93e8-cf27351718cf | 2
+2e366fc7-e878-5097-9370-dc357bf72d86 | 2
+3f39871f-6ad4-596b-a30d-50f9f32e8250 | 2
+41f7b45a-677f-56a3-9b29-8aece0bc614b | 2
+477bb0dc-f204-515c-8073-0bcdcbdc1928 | 2
+681cc739-45f0-58b9-95a6-c9e99a9f2d78 | 2
+6ff637e7-8f4d-5bd6-b40f-3b743533acd8 | 2
+7440ebe8-e47c-53c6-b4aa-fb9970ce9b9d | 2
+752bd992-c034-50a9-97fa-92fac5fe57d6 | 2
+7b98698c-597e-5e39-b00b-911fa910a141 | 2
+94775895-0e60-52fb-b730-fd7a27ef689a | 2
+94f6c4f6-e5d3-5dc2-b392-9c002fdfda25 | 2
+9a48d22b-e772-5181-bf0f-ab423e4b3ac7 | 2
+a277c9b1-0cee-5bae-9ace-66a0096ad5b0 | 2
+b2a69b89-ed9d-5d32-92ed-612f540d6ae0 | 2
+b4fce6ff-8b6a-5aa0-b085-7efdb748715f | 2
+b5a35645-a386-568b-a493-c6501c6605ab | 2
+bdb8f024-8e90-52f8-87b2-d37485107158 | 2
+d0244dfc-ef57-54d0-8ea3-6e044db0e256 | 2
+ee452f3e-218b-5a91-8070-4796eb0175ca | 2
+f612f76d-a675-5424-aa78-25c1bf3daa9b | 2
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+terminal_id | invalid_reference_count
+INVALID_TERMINAL_999 | 10
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+payment_method | failure_reason | failed_transactions | failed_amount
+UPI | invalid_payment_details | 159 | 2131396.2
+UPI | bank_timeout | 155 | 1833461.3
+wallet | authentication_failed | 154 | 2167883.75
+wallet | insufficient_funds | 148 | 1895832.06
+UPI | authentication_failed | 144 | 1647743.97
+wallet | transaction_limit_exceeded | 144 | 2114624.28
+UPI | transaction_limit_exceeded | 141 | 2099878.44
+UPI | insufficient_funds | 140 | 1643702.42
+UPI | network_error | 138 | 1959302.57
+wallet | network_error | 137 | 1795102.5
+wallet | bank_timeout | 136 | 1791079.73
+wallet | invalid_payment_details | 135 | 1547431.01
+debit_card | authentication_failed | 62 | 1308922.13
+credit_card | insufficient_funds | 62 | 1318044.11
+credit_card | authentication_failed | 60 | 1325515.64
+credit_card | transaction_limit_exceeded | 55 | 1145558.48
+credit_card | invalid_payment_details | 54 | 1004197.05
+debit_card | invalid_payment_details | 54 | 939396.32
+debit_card | insufficient_funds | 52 | 923810.52
+credit_card | bank_timeout | 50 | 848578.4
+debit_card | transaction_limit_exceeded | 49 | 844027.21
+debit_card | network_error | 48 | 1007384.78
+debit_card | bank_timeout | 45 | 775858.63
+credit_card | network_error | 40 | 946967.89
+net_banking | bank_timeout | 26 | 841220.21
+--------------------------------------------------------------------------------
+
+python : 2026-12-04 19:25:27,010 | INFO | Found credentials in shared credentials 
+file: ~/.aws/credentials
+At line:1 char:1
++ python scripts/run_athena_sql.py sql/athena/04_data_quality_checks.sq ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-04 19:2...aws/credentials:Stri 
+   ng) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-04 19:25:27,182 | INFO | Executing statement 1 of 4
+2026-12-04 19:25:27,818 | INFO | Query submitted: 
+148c4fac-34fc-46c5-b144-7f80f9be6342
+2026-12-04 19:25:29,943 | INFO | Query succeeded. Bytes scanned: 12528796
+2026-12-04 19:25:30,054 | INFO | Executing statement 2 of 4
+2026-12-04 19:25:30,154 | INFO | Query submitted: 
+757a1f54-3e18-48cb-bd85-11c14d07e245
+2026-12-04 19:25:32,246 | INFO | Query succeeded. Bytes scanned: 12567492
+2026-12-04 19:25:32,355 | INFO | Executing statement 3 of 4
+2026-12-04 19:25:32,450 | INFO | Query submitted: 
+fdee3449-ffa9-4e8e-b3fd-272401d8fe16
+2026-12-04 19:25:34,548 | INFO | Query succeeded. Bytes scanned: 13250758
+2026-12-04 19:25:34,649 | INFO | Executing statement 4 of 4
+2026-12-04 19:25:34,757 | INFO | Query submitted: 
+33c37b12-b619-4363-b542-f7a2ad436028
+2026-12-04 19:25:36,852 | INFO | Query succeeded. Bytes scanned: 14047564
+2026-12-04 19:25:36,950 | INFO | All 4 SQL statements completed successfully
+
+--------------------------------------------------------------------------------
+total_records | unique_event_ids | duplicate_excess_records | null_merchant_ids | null_terminal_ids | negative_amounts | malformed_timestamps | inconsistent_failure_reasons | nonstandard_payment_methods | nonstandard_transaction_statuses
+25025 | 25000 | 25 | 10 | 10 | 10 | 10 | 10 | 10 | 10
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+invalid_terminal_references
+10
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+orphan_risk_events
+5
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+invalid_settlement_dates
+5
+--------------------------------------------------------------------------------
+
+
