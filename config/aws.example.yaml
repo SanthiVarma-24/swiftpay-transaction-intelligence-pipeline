@@ -1,0 +1,59 @@
+
+aws:
+  region: "ap-south-2"
+
+s3:
+  bucket_name: your-swiftpay-bucket-name
+
+  prefixes:
+    merchants: "bronze/merchants/"
+    terminals: "bronze/terminals/"
+    transactions: "bronze/transactions/"
+    risk_events: "bronze/risk_events/"
+    settlements: "bronze/settlements/"
+    silver: "silver/"
+    gold: "gold/"
+    quarantine: "quarantine/"
+    athena_results: "athena-results/"
+    audit: "audit/"
+
+kinesis:
+  mode: "actual"
+  stream_name: "swiftpay-transaction-stream"
+  shard_count: 1
+  retention_hours: 24
+  producer_batch_size: 100
+
+lambda:
+  ingestion_function_name: "swiftpay-transaction-ingestion"
+  ingestion_role_name: "swiftpay-ingestion-lambda-role"
+  batch_size: 100
+  timeout_seconds: 60
+  memory_mb: 256
+
+dynamodb:
+  table_name: "swiftpay-merchant-risk-config"
+  risk_thresholds:
+    low: 50000
+    medium: 25000
+    high: 10000
+  
+
+sqs:
+  queue_name: "swiftpay-risk-review-queue"
+
+sns:
+  topic_name: "swiftpay-fraud-alerts"
+
+glue:
+  database_name: "swiftpay_bronze"
+  silver_database_name: "swiftpay_silver"
+
+athena:
+  workgroup_name: "swiftpay-analytics"
+
+redshift:
+  namespace_name: swiftpay-namespace
+  workgroup_name: swiftpay-workgroup
+  database_name: swiftpay
+  schema_name: analytics
